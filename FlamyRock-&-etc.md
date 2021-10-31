@@ -1,1 +1,0 @@
-Welcome to SMR's documentation!

@@ -22,3 +22,19 @@ Not only that, but **File** module simplifies some operations and etc.
 
 **File.lines(name (string))** - Equivalent of **io.lines**, but it also searches for file.<br />
 
+## Example Code
+
+```lua
+local file = File.exists("hello.txt")
+print(file)
+--Will print filepath or nil, depending on file's existance. (Also console should be enabled)
+```
+
+```lua
+local file = File.exists("hello.txt", {
+    'world/',
+    'universe/'
+})
+print(file)
+--Will print filepath or nil, depending on file's existance, and if file exists at least in those folders.
+```

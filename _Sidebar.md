@@ -2,6 +2,9 @@
 
 * [Introduction](Home)
 
+## Concepts
+* [Filesystem]()
+
 ## Lua
 * [table](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Table)
 * [string](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-String)
@@ -26,10 +29,17 @@
 * [libManager](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-libManager)
 
 ## Classes
+* [Effect]()
+### Level
 * [Player]()
 * [NPC]()
-* [Effect]()
 * [Block]()
 * [BGO]()
+### World
+* [Tile]()
+* [Scenery]()
+* [Zone]()
+* [WorldLevel]()
+* [World]()
 
 ## Modules-"Helpers"

@@ -8,6 +8,7 @@
 * [String](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-String)
 * [Math](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Math)
 * [Coroutine](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Coroutine)
+* [Debug]()
 
 ### Additions
 * [Vector](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Vector)

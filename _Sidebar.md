@@ -3,21 +3,21 @@
 * [Introduction](Home)
 
 ## Lua
-* [Table](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Table)
-* [String](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-String)
-* [Math](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Math)
-* [Coroutine](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Coroutine)
-* [Debug]()
+* [table](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Table)
+* [string](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-String)
+* [math](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Math)
+* [coroutine](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Coroutine)
 
 ### Additions
-* [Vector](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Vector)
-* [Thread & Channel](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Thread,-Channel)
+* [vector](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Vector)
+* [thread & channel](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Thread,-Channel)
 
-### LuaJit Additions
+### Other
 * [bit]()
 * [utf8]()
 * [jit]()
 * [ffi]()
+* [debug]()
 
 ## Built-in modules
 * [File](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-File)

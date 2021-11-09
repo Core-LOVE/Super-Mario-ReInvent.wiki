@@ -17,3 +17,12 @@
 * [Engine](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Engine)
 * [Graphics, Color & Sprite](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Modules)-Graphics,-Color-and-Sprite)
 * [libManager](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-libManager)
+
+## Classes
+* [Player]()
+* [NPC]()
+* [Effect]()
+* [Block]()
+* [BGO]()
+
+## Modules-"Helpers"

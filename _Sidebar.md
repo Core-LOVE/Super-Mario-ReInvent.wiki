@@ -3,7 +3,6 @@
 * [Introduction](Home)
 
 ## Lua
-### Modules
 * [Table](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Table)
 * [String](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-String)
 * [Math](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Lua)-Math)

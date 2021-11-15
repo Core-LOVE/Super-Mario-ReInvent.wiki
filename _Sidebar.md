@@ -18,9 +18,6 @@
 ### Other
 * [bit]()
 * [utf8]()
-* [jit]()
-* [ffi]()
-* [debug]()
 
 ## Built-in modules
 * [File](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-File)

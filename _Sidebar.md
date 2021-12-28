@@ -14,7 +14,7 @@
 ### Lua (Additions)
 * [vector](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Vector)
 * [thread & channel](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Thread,-Channel)
-* [physics](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Thread,-Channel)
+* [physics](https://github.com/Core-LOVE/Super-Mario-ReInvent/wiki/(API)-(Module)-Physics)
 
 ### Other
 * [bit]()

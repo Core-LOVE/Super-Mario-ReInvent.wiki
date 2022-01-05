@@ -19,6 +19,7 @@ In SMR there is a few new functions for them, which you may find useful.
 **table.icontains** - Same as **table.contains**, except it searches only in numeric keys.<br />
 **table.map(origTable (table))** - Returns lookup table.<br />
 **table.unmap(origTable (table))** - Turns lookup table into normal one.<br />
-****
- 
-
+**table.reverse(origTable (table))** - Reverses the order of keys and returns new table object with results.<br />
+**table.random(tb (table), min, max)** - Acts like **math.random**, except it returns random key from table.<br />
+**table.irandom** - Same as **table.random**, except it searches only in numeric keys.<br />
+**table.get(origTable (table), arg2 (can be either function or table))** - Returns new table object with entries from original table. arg2 can be used to sort out unneeded keys.

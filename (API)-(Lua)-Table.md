@@ -22,4 +22,15 @@ In SMR there is a few new functions for them, which you may find useful.
 **table.reverse(origTable (table))** - Reverses the order of keys and returns new table object with results.<br />
 **table.random(tb (table), min, max)** - Acts like **math.random**, except it returns random key from table.<br />
 **table.irandom** - Same as **table.random**, except it searches only in numeric keys.<br />
-**table.get(origTable (table), arg2 (can be either function or table))** - Returns new table object with entries from original table. arg2 can be used to sort out unneeded keys.
+**table.get(origTable (table), arg2 (can be either function or table))** - Returns new table object with entries from original table. arg2 can be used to sort out unneeded keys. **Example:**<br />
+```lua
+local t = {
+    {id = 1, meow = 0},
+    {id = 2, meow = 1},
+    {id = 3, meow = 0},
+}
+
+local n = table.get(t, function(a)
+    return (a.id == 2 and a.meow == 1)
+end)
+```
